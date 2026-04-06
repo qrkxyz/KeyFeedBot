@@ -110,3 +110,8 @@ app/
 ├── utils/            # 日志、校验、SSRF 防护
 └── main.py           # 入口
 ```
+
+## 演示
+
+演示bot
+@rss_key_bot
